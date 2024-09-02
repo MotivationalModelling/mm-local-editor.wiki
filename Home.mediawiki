@@ -1,3 +1,6 @@
+# User Manual for Motivational Model Editor 
+## Motivationalmodelling.com  
+
 ## About Motivational Models 
  
 Motivational models arose from goal models and agent-oriented methods described in Sterling, L. and Taveter, K. The Art of Agent Oriented Modeling, MIT Press, 2009. Motivational models present a hierarchical structure of the goals of the system at a high-level of abstraction. The models capture roles of system stakeholders, the functional goals of the system, the quality goals of the system, and emotional goals, which represent both the positive feelings people want to have when interacting with the system, and possible concerns. 
