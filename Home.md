@@ -1,5 +1,4 @@
-# User Manual for Motivational Model Editor 
-Motivationalmodelling.com  
+# User Manual for Motivational Model Editor  
 
 ## About Motivational Models 
  
