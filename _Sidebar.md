@@ -4,7 +4,7 @@
 
 ## Step by step guide to creating a Motivational Model
 ### [Create a Goal List](https://github.com/MotivationalModelling/mm-local-editor/wiki/Create-a-Goal-List)
-### Arrange Hierarchy
+### [Arrange Hierarchy](https://github.com/MotivationalModelling/mm-local-editor/wiki/Arrange-Hierarchy)
 ### [Render Graph](https://github.com/MotivationalModelling/mm-local-editor/wiki/Render-Graph)
 
 ## Other Features
