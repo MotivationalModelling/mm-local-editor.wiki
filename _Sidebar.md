@@ -1,1 +1,1 @@
-Contents
+[Contents](https://github.com/MotivationalModelling/mm-local-editor/wiki/Contents)
