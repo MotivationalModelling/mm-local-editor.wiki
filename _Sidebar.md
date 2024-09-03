@@ -1,1 +1,12 @@
-## [Contents](https://github.com/MotivationalModelling/mm-local-editor/wiki/Contents)
+# Contents
+
+## Home
+
+## Step by step guide to creating a Motivational Model
+### Create a Goal List
+### Arrange Hierarchy
+### Render Graph
+
+## Other Features
+### Export & Save Models
+### Customisable Graph Layout and color
