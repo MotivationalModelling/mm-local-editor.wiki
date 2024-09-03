@@ -1,6 +1,6 @@
 # Contents
 
-## Home
+## [Home](https://github.com/MotivationalModelling/mm-local-editor/wiki)
 
 ## Step by step guide to creating a Motivational Model
 ### Create a Goal List
