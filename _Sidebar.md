@@ -9,4 +9,4 @@
 
 ## Other Features
 ### Export & Save Models
-### Customisable Graph Layout and color
+### [Customisable Graph Layout and color](https://github.com/MotivationalModelling/mm-local-editor/wiki/Customisable-Graph-Layout-and-color)
