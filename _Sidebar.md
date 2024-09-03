@@ -8,5 +8,5 @@
 ### Render Graph
 
 ## Other Features
-### Export & Save Models
+### [Export & Save Models](https://github.com/MotivationalModelling/mm-local-editor/wiki/Export-&-Save-Models)
 ### [Customisable Graph Layout and color](https://github.com/MotivationalModelling/mm-local-editor/wiki/Customisable-Graph-Layout-and-color)
