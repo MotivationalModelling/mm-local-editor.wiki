@@ -1,2 +1,6 @@
 ## The Goal Table
 ![](https://github.com/MotivationalModelling/mm-local-editor/blob/main/wiki_images/Goal%20List%201.png)
+The goal table allows you to start building your motivational model by adding goals (emotional, functional, etc.) and the roles related to it, select the goal type you want to create by clicking the shape button on the top:
+![](https://github.com/MotivationalModelling/mm-local-editor/blob/main/wiki_images/Goal%20List%202.png)
+If you want to add new goals, click the Add Goal button or press Enter, the Select All button enables you to perform operations on all goals in current category:
+![](https://github.com/MotivationalModelling/mm-local-editor/blob/main/wiki_images/Goal%20List%203.png) 
