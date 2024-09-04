@@ -14,3 +14,6 @@ It is difficult for multiple stakeholders to understand their differences at the
 ### Encouraging Emotional engagement  
 A key factor for the success of a project is having participants emotionally engaged. Being explicit on emotional expectations from the outset encourages positive participation from people involved. 
 
+## Getting started
+On the menu page, click the "Create Model" to get started on building your own motivational model:
+![](https://github.com/MotivationalModelling/mm-local-editor/blob/main/wiki_images/Menu.png)
