@@ -11,6 +11,3 @@
 ### [1. Export & Save Models](https://github.com/MotivationalModelling/mm-local-editor/wiki/Export-&-Save-Models)
 ### [2. Customisable Graph Layout and color](https://github.com/MotivationalModelling/mm-local-editor/wiki/Customisable-Graph-Layout-and-color)
 
-## Getting Started
-If you want to create a motivational model with our mm-editor
-![](https://github.com/MotivationalModelling/mm-local-editor/blob/main/wiki_images/Menu.png)
