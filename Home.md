@@ -14,6 +14,9 @@ It is difficult for multiple stakeholders to understand their differences at the
 ### Encouraging Emotional engagement  
 A key factor for the success of a project is having participants emotionally engaged. Being explicit on emotional expectations from the outset encourages positive participation from people involved. 
 
+## About AMMBER
+AMMBER stands for "A Motivational Model Builder For Essential Requirements", which is an open source react web application dedicated to create an environment that helps people learn about and create motivational models. It also supports  digitally exporting and importing digital copies of motivational models.
+
 ## Getting started
 On the menu page, click the "Create Model" to get started on building your own motivational model:
 ![](https://github.com/MotivationalModelling/mm-local-editor/blob/main/wiki_images/Menu.png)
