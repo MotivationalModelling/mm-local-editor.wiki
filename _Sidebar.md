@@ -12,4 +12,4 @@
 ### [2. Customisable Graph Layout and color](https://github.com/MotivationalModelling/mm-local-editor/wiki/2.-Customisable-Graph-Layout-and-color)
 
 ## Coding notes
-### Code formatting
+### [1. Code formatting]
