@@ -12,3 +12,31 @@ Please don't put spaces inside braces. It just pads the code out for very little
 
 ### Always wrap arguments in arrow functions
 You only need to wrap arguments to arrow functions in parentheses when there are zero or more than one argument being declared. Just always use parentheses because it makes that pattern stand out.
+
+### Lists of dicts
+This is a common thing to see in Typescript code. Try to make things compact but readable to maximise the information for the person reading:
+```typescript
+export const defaultTreeData: TreeItem[] = [{
+    id: 1,
+    content: "Do",
+    type: "Do",
+    children: [{
+        id: 6,
+        content: "Do1",
+        type: "Do",
+        children: [{
+            id: 7,
+            content: "Do2",
+            type: "Do",
+            children: []
+        }]
+    }, {
+        id: 8,
+        content: "Do3",
+        type: "Do",
+        children: []
+    }]
+}, {
+    [...]
+}];
+```
