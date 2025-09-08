@@ -11,3 +11,5 @@
 ### [1. Export & Save Models](https://github.com/MotivationalModelling/mm-local-editor/wiki/1.-Export-&-Save-Models)
 ### [2. Customisable Graph Layout and color](https://github.com/MotivationalModelling/mm-local-editor/wiki/2.-Customisable-Graph-Layout-and-color)
 
+## Coding notes
+### Code formatting
