@@ -13,3 +13,4 @@
 
 ## Coding notes
 ### [1. Code formatting](https://github.com/MotivationalModelling/mm-local-editor/wiki/Code-formatting)
+### [2. Making a release](https://github.com/MotivationalModelling/mm-local-editor/wiki/making-a-release)
