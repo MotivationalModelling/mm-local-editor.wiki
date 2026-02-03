@@ -16,7 +16,3 @@ A key factor for the success of a project is having participants emotionally eng
 
 ## About AMMBER
 AMMBER stands for "A Motivational Model Builder For Essential Requirements", which is an open source react web application dedicated to create an environment that helps people learn about and create motivational models with ease. It also supports  digitally exporting and importing digital copies of motivational models.
-
-### Getting started
-On the menu page, click the "Create Model" to get started on building your own motivational model:
-<img width="1269" height="633" alt="HomePage" src="https://github.com/user-attachments/assets/31fc4ce7-0a85-4e97-9dd9-5dd05aa2f6a4" />
