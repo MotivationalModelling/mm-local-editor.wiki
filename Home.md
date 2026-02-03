@@ -19,4 +19,4 @@ AMMBER stands for "A Motivational Model Builder For Essential Requirements", whi
 
 ### Getting started
 On the menu page, click the "Create Model" to get started on building your own motivational model:
-![](https://github.com/MotivationalModelling/mm-local-editor/blob/main/wiki_images/Menu.png)
+<img width="1269" height="633" alt="HomePage" src="https://github.com/user-attachments/assets/31fc4ce7-0a85-4e97-9dd9-5dd05aa2f6a4" />
