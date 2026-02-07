@@ -4,7 +4,12 @@
 
 ## Introduction
 ### [Getting Started](https://github.com/MotivationalModelling/mm-local-editor/wiki/Getting-Started)
-### [Navigating the Interface](https://github.com/MotivationalModelling/mm-local-editor/wiki/Navigating-the-Interface)
+
+## Navigating the Interface
+### [Home Page](https://github.com/MotivationalModelling/mm-local-editor/wiki/Home-Page)
+### Editor Page
+#### [Editor 1 - Enter Goals / Arrange Hierarchy](https://github.com/MotivationalModelling/mm-local-editor/wiki/Editor-1-Enter-Goals-Arrange-Hierarchy)
+#### [Editor 2 - Arrange Hierarchy / Render Model](https://github.com/MotivationalModelling/mm-local-editor/wiki/Editor-2-Arrange-Hierarchy-Render-Model)
 
 ## Step by step guide to creating a Motivational Model
 ### [1. Create a Goal List](https://github.com/MotivationalModelling/mm-local-editor/wiki/1.-Create-a-Goal-List)
