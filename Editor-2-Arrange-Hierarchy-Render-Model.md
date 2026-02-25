@@ -7,7 +7,7 @@ See [Header section in Editor Page 1](https://github.com/MotivationalModelling/m
 See [Navigation Bar section in Editor Page 1](https://github.com/MotivationalModelling/mm-local-editor/wiki/Editor-1-Enter-Goals-And-Arrange-Hierarchy#Navigation-Bar) for more information.
 
 ## Hierarchy View Section (Left)
-See [Hierarchy View (right) section in Editor Page 1](https://github.com/MotivationalModelling/mm-local-editor/wiki/Editor-1-Enter-Goals-And-Arrange-Hierarchy#Hierarchy-View-Section-(Left)) for more information.
+See [Hierarchy View (Right) section in Editor Page 1](https://github.com/MotivationalModelling/mm-local-editor/wiki/Editor-1-Enter-Goals-And-Arrange-Hierarchy#Hierarchy-View-Section-(Right)) for more information.
 
 ## Model View Section (Right)
 In the model view, goals are represented as a structured hierarchical model. The layout of the model is generated automatically to enhance efficiency and reduce manual effort. Nonetheless, users retain the ability to select and drag individual goals to manually adjust their positions when finer control is required.
