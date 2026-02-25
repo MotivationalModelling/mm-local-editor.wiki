@@ -11,10 +11,14 @@
 #### [Editor 1 - Enter Goals / Arrange Hierarchy](https://github.com/MotivationalModelling/mm-local-editor/wiki/Editor-1-Enter-Goals-And-Arrange-Hierarchy)
 #### [Editor 2 - Arrange Hierarchy / Render Model](https://github.com/MotivationalModelling/mm-local-editor/wiki/Editor-2-Arrange-Hierarchy-And-Render-Model)
 
-## Step by step guide to creating a Motivational Model
-### [1. Create a Goal List](https://github.com/MotivationalModelling/mm-local-editor/wiki/1.-Create-a-Goal-List)
-### [2. Arrange Hierarchy](https://github.com/MotivationalModelling/mm-local-editor/wiki/2.-Arrange-Hierarchy)
-### [3. Render Graph](https://github.com/MotivationalModelling/mm-local-editor/wiki/3.-Render-Graph)
+## Core Features
+### [Creating a New Model (With Default Goals)](https://github.com/MotivationalModelling/mm-local-editor/wiki/Create-a-New-Model)
+### [Editing the Goals](https://github.com/MotivationalModelling/mm-local-editor/wiki/Editing-the-Goals)
+### [Editing the Model](https://github.com/MotivationalModelling/mm-local-editor/wiki/Editing-the-Model)
+### [Exporting the Model](https://github.com/MotivationalModelling/mm-local-editor/wiki/Exporting-the-Model)
+### [Saving the Model](https://github.com/MotivationalModelling/mm-local-editor/wiki/Saving-the-Model)
+### [Opening a Saved Model](https://github.com/MotivationalModelling/mm-local-editor/wiki/Opening-a-Saved-Model)
+
 
 ## Other Features
 ### [1. Export & Save Models](https://github.com/MotivationalModelling/mm-local-editor/wiki/1.-Export-&-Save-Models)
