@@ -1,8 +1,10 @@
 This page is to enter goals, classify them by type, and arrange them into a hierarchy as the basis of your motivational model.
+
 ![editor page 1](https://github.com/MotivationalModelling/mm-local-editor/blob/main/wiki_images/pages/Editor1.png)
 
 ## Header
 There is a header included 4 buttons on top of each page, where the user could click to do a specific task.
+
 ![header](https://github.com/MotivationalModelling/mm-local-editor/blob/main/wiki_images/screenshots/Header.png)
 
 ### Buttons in the Header:
@@ -13,6 +15,7 @@ There is a header included 4 buttons on top of each page, where the user could c
 
 ## Navigation Bar
 Below the header, there is a navigation bar with two buttons that take the user to the corresponding subpages. Note that if a button is blue, it indicates the current page.
+
 ![header](https://github.com/MotivationalModelling/mm-local-editor/blob/main/wiki_images/screenshots/NavigationBar.png)
 
 ### Main elements in the Navigation Bar:
@@ -22,7 +25,7 @@ Below the header, there is a navigation bar with two buttons that take the user 
 > Noted that the model is only created after the first time you click this button and only the goals in the hierarchy view will be included (goals in the goal list won’t be included).
 
 ## Goal List Section (Left)
-In the goal list pane, there are five categories into which items can be entered: do, be, feel, concern, and who. Do, be, feel are goals, who is a stakeholder, and concern is effectively an `anti=goal,' which correspond to the elements of the do–be–feel framework.
+In the goal list pane, there are five categories into which items can be entered: do, be, feel, concern, and who. Do, be, feel are goals, who is a stakeholder, and concern is effectively an `anti-goal,' which correspond to the elements of the do–be–feel framework.
 
 Entering items into these lists is straightforward. Goals can be dragged from the goal list on the left and dropped into the hierarchy view to include them in the model and manage the hierarchy.
 ![goal list](https://github.com/MotivationalModelling/mm-local-editor/blob/main/wiki_images/screenshots/GoalList.png)
@@ -39,4 +42,5 @@ Goals from the goal list can be transferred into the hierarchy view to support t
 To incorporate goals into the hierarchy view, you may drag a goal from the goal list and drop it into a cluster. Alternatively, one or more goals can be selected, and the Add Group function can be used to add them simultaneously.
 
 To organise the graph hierarchy, you can drag the goals to different positions. Adjust their positions within a cluster (left or right) to refine the hierarchical structure. You can also hide/expand the sub-goals by clicking on the –/+ sign.
+
 ![hierarchy view](https://github.com/MotivationalModelling/mm-local-editor/blob/main/wiki_images/screenshots/HierarchyView.png)
