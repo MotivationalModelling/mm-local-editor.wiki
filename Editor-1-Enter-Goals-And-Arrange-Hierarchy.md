@@ -9,7 +9,7 @@ There is a header included 4 buttons on top of each page, where the user could c
 
 ### Buttons in the Header:
 - ![reset button](https://github.com/MotivationalModelling/mm-local-editor/blob/main/wiki_images/buttons/Reset.png) – esets the model to either the default model or an empty model.
-- ![export button](https://github.com/MotivationalModelling/mm-local-editor/blob/main/wiki_images/buttons/Export.png) – Allows you to export the graph in PNG or SVG format. Only available in [Editor 2 - Arrange Hierarchy / Render Model](https://github.com/MotivationalModelling/mm-local-editor/wiki/EEditor-2-Arrange-Hierarchy-Render-Model) page.
+- ![export button](https://github.com/MotivationalModelling/mm-local-editor/blob/main/wiki_images/buttons/Export.png) – Allows you to export the graph in PNG or SVG format. Only available in [Editor 2 - Arrange Hierarchy / Render Model](https://github.com/MotivationalModelling/mm-local-editor/wiki/EEditor-2-Arrange-Hierarchy-And-Render-Model) page.
 - ![save button](https://github.com/MotivationalModelling/mm-local-editor/blob/main/wiki_images/buttons/Save.png) – Allows you to save the model in JSON format for future use or collaboration.
 - ![home button](https://github.com/MotivationalModelling/mm-local-editor/blob/main/wiki_images/buttons/Home.png) – Navigates back to [Home Page](https://github.com/MotivationalModelling/mm-local-editor/wiki/Home-Page).
 
@@ -19,8 +19,8 @@ Below the header, there is a navigation bar with two buttons that take the user 
 ![header](https://github.com/MotivationalModelling/mm-local-editor/blob/main/wiki_images/screenshots/NavigationBar.png)
 
 ### Main elements in the Navigation Bar:
-- ![navigate to editor 1 button](https://github.com/MotivationalModelling/mm-local-editor/blob/main/wiki_images/buttons/NavigateEditor1.png) – Navigates to [Editor Page 1](https://github.com/MotivationalModelling/mm-local-editor/wiki/Editor-1-Enter-Goals-Arrange-Hierarchy).
-- ![navigate to editor 2 button](https://github.com/MotivationalModelling/mm-local-editor/blob/main/wiki_images/buttons/NavigateEditor2.png) – Navigates to [Editor Page 2](https://github.com/MotivationalModelling/mm-local-editor/wiki/Editor-2-Arrange-Hierarchy-Render-Model). Clicking this button also creates a model based on the goals and hierarchy defined in the hierarchy view.
+- ![navigate to editor 1 button](https://github.com/MotivationalModelling/mm-local-editor/blob/main/wiki_images/buttons/NavigateEditor1.png) – Navigates to [Editor 1 - Enter Goals / Arrange Hierarchy](https://github.com/MotivationalModelling/mm-local-editor/wiki/Editor-1-Enter-Goals-And-Arrange-Hierarchy).
+- ![navigate to editor 2 button](https://github.com/MotivationalModelling/mm-local-editor/blob/main/wiki_images/buttons/NavigateEditor2.png) – Navigates to [Editor 2 - Arrange Hierarchy / Render Model](https://github.com/MotivationalModelling/mm-local-editor/wiki/Editor-2-Arrange-Hierarchy-And-Render-Model). Clicking this button also creates a model based on the goals and hierarchy defined in the hierarchy view.
 
 > Noted that the model is only created after the first time you click this button and only the goals in the hierarchy view will be included (goals in the goal list won’t be included).
 
