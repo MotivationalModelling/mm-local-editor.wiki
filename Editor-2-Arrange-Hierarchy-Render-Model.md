@@ -18,5 +18,6 @@ Once the model has been finalised, AMMBER offers functionality to export the mod
 
 ![model view](https://github.com/MotivationalModelling/mm-local-editor/blob/main/wiki_images/screenshots/ModelView.png)
 
->To change the color or font size, you must first select goal(s). See [here](https://github.com/MotivationalModelling/mm-local-editor/wiki/Edit-Model) for a more detailed guide.
->Use the Zoom Toolbar (zoom toolbar)[https://github.com/MotivationalModelling/mm-local-editor/blob/main/wiki_images/buttons/Zoom.png] to adjust the view of your model. You can zoom in to see details, fit the model to the screen for an overview, or zoom out to see the overall structure.
+>Note:
+> - To change the color or font size, you must first select goal(s). See [here](https://github.com/MotivationalModelling/mm-local-editor/wiki/Edit-Model) for a more detailed guide.
+> - Use the Zoom Toolbar ![zoom toolbar](https://github.com/MotivationalModelling/mm-local-editor/blob/main/wiki_images/buttons/Zoom.png) to adjust the view of your model. You can zoom in to see details, fit the model to the screen for an overview, or zoom out to see the overall structure.
