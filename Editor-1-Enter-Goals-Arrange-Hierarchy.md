@@ -16,4 +16,27 @@ Below the header, there is a navigation bar with two buttons that take the user 
 ![header](https://github.com/MotivationalModelling/mm-local-editor/blob/main/wiki_images/screenshots/NavigationBar.png)
 
 ### Main elements in the Navigation Bar:
+- ![navigate to editor 1 button](https://github.com/MotivationalModelling/mm-local-editor/blob/main/wiki_images/buttons/NavigateEditor1.png) – Navigates to [Editor Page 1](https://github.com/MotivationalModelling/mm-local-editor/wiki/Editor-1-Enter-Goals-Arrange-Hierarchy).
+- ![navigate to editor 2 button](https://github.com/MotivationalModelling/mm-local-editor/blob/main/wiki_images/buttons/NavigateEditor2.png) – Navigates to [Editor Page 2](https://github.com/MotivationalModelling/mm-local-editor/wiki/Editor-2-Arrange-Hierarchy-Render-Model). Clicking this button also creates a model based on the goals and hierarchy defined in the hierarchy view.
 
+> Noted that the model is only created after the first time you click this button and only the goals in the hierarchy view will be included (goals in the goal list won’t be included).
+
+## Goal List Section (Left)
+In the goal list pane, there are five categories into which items can be entered: do, be, feel, concern, and who. Do, be, feel are goals, who is a stakeholder, and concern is effectively an `anti=goal,' which correspond to the elements of the do–be–feel framework.
+
+Entering items into these lists is straightforward. Goals can be dragged from the goal list on the left and dropped into the hierarchy view to include them in the model and manage the hierarchy.
+![goal list](https://github.com/MotivationalModelling/mm-local-editor/blob/main/wiki_images/screenshots/GoalList.png)
+
+### Main elements in the Navigation Bar:
+- ![add goal button](https://github.com/MotivationalModelling/mm-local-editor/blob/main/wiki_images/buttons/AddGoal.png) – Adds a new goal to the goal list.
+- ![delete goal button](https://github.com/MotivationalModelling/mm-local-editor/blob/main/wiki_images/buttons/DeleteGoal.png) – Deletes an existing goal in the goal list.
+- ![add group button](https://github.com/MotivationalModelling/mm-local-editor/blob/main/wiki_images/buttons/AddGroup.png) – Allows you to add a group of selected goals to the hierarchy view.
+- ![delete selected button](https://github.com/MotivationalModelling/mm-local-editor/blob/main/wiki_images/buttons/DeleteSelected.png) – Allows you to delete a group of selected goals from the goal list.
+
+## Hierarchy View Section (Right)
+Goals from the goal list can be transferred into the hierarchy view to support the organisation of hierarchical relationships. Within this view, the relative positions of goals inside a cluster can be adjusted to refine the hierarchical structure. For instance, repositioning a goal horizontally within a cluster enables the construction or modification of parent–child relationships.
+
+To incorporate goals into the hierarchy view, you may drag a goal from the goal list and drop it into a cluster. Alternatively, one or more goals can be selected, and the Add Group function can be used to add them simultaneously.
+
+To organise the graph hierarchy, you can drag the goals to different positions. Adjust their positions within a cluster (left or right) to refine the hierarchical structure. You can also hide/expand the sub-goals by clicking on the –/+ sign.
+![hierarchy view](https://github.com/MotivationalModelling/mm-local-editor/blob/main/wiki_images/screenshots/HierarchyView.png)
