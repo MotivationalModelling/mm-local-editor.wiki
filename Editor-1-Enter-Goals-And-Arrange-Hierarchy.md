@@ -8,7 +8,7 @@ There is a header included 4 buttons on top of each page, where the user could c
 ![header](https://github.com/MotivationalModelling/mm-local-editor/blob/main/wiki_images/screenshots/Header.png)
 
 ### Buttons in the Header:
-- ![reset button](https://github.com/MotivationalModelling/mm-local-editor/blob/main/wiki_images/buttons/Reset.png) – esets the model to either the default model or an empty model.
+- ![reset button](https://github.com/MotivationalModelling/mm-local-editor/blob/main/wiki_images/buttons/Reset.png) – resets the model to either the default model or an empty model.
 - ![export button](https://github.com/MotivationalModelling/mm-local-editor/blob/main/wiki_images/buttons/Export.png) – Allows you to export the graph in PNG or SVG format. Only available in [Editor 2 - Arrange Hierarchy / Render Model](https://github.com/MotivationalModelling/mm-local-editor/wiki/EEditor-2-Arrange-Hierarchy-And-Render-Model) page.
 - ![save button](https://github.com/MotivationalModelling/mm-local-editor/blob/main/wiki_images/buttons/Save.png) – Allows you to save the model in JSON format for future use or collaboration.
 - ![home button](https://github.com/MotivationalModelling/mm-local-editor/blob/main/wiki_images/buttons/Home.png) – Navigates back to [Home Page](https://github.com/MotivationalModelling/mm-local-editor/wiki/Home-Page).
