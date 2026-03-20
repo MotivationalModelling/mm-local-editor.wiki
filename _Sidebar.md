@@ -8,14 +8,14 @@
 ## Navigating the Interface
 ### [Home Page](https://github.com/MotivationalModelling/mm-local-editor/wiki/Home-Page)
 ### Editor Page
-#### [Editor 1 - Enter Goals / Arrange Hierarchy](https://github.com/MotivationalModelling/mm-local-editor/wiki/Editor-1-Enter-Goals-And-Arrange-Hierarchy)
-#### [Editor 2 - Arrange Hierarchy / Render Model](https://github.com/MotivationalModelling/mm-local-editor/wiki/Editor-2-Arrange-Hierarchy-And-Render-Model)
+- [Editor 1 - Enter Goals / Arrange Hierarchy](https://github.com/MotivationalModelling/mm-local-editor/wiki/Editor-1-Enter-Goals-And-Arrange-Hierarchy)
+- [Editor 2 - Arrange Hierarchy / Render Model](https://github.com/MotivationalModelling/mm-local-editor/wiki/Editor-2-Arrange-Hierarchy-And-Render-Model)
 
 ## Core Features
 ### [Creating a New Model (With Default Goals)](https://github.com/MotivationalModelling/mm-local-editor/wiki/Create-a-New-Model)
 ### Editing the Goals
-#### [Adding New Goals](https://github.com/MotivationalModelling/mm-local-editor/wiki/Adding-New-Goals)
-#### [Deleting Existing Goals](https://github.com/MotivationalModelling/mm-local-editor/wiki/Deleting-Existing-Goals)
+- [Adding New Goals](https://github.com/MotivationalModelling/mm-local-editor/wiki/Adding-New-Goals)
+- [Deleting Existing Goals](https://github.com/MotivationalModelling/mm-local-editor/wiki/Deleting-Existing-Goals)
 ### [Arranging the Hierarchy](https://github.com/MotivationalModelling/mm-local-editor/wiki/Arranging-the-Hierarchy)
 ### [Editing the Model](https://github.com/MotivationalModelling/mm-local-editor/wiki/Editing-the-Model)
 ### [Exporting the Model](https://github.com/MotivationalModelling/mm-local-editor/wiki/Exporting-the-Model)
