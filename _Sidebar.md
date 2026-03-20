@@ -13,7 +13,9 @@
 
 ## Core Features
 ### [Creating a New Model (With Default Goals)](https://github.com/MotivationalModelling/mm-local-editor/wiki/Create-a-New-Model)
-### [Editing the Goals](https://github.com/MotivationalModelling/mm-local-editor/wiki/Editing-the-Goals)
+### Editing the Goals
+#### Adding New Goals](https://github.com/MotivationalModelling/mm-local-editor/wiki/Adding-New-Goals)
+#### Deleting Existing Goals](https://github.com/MotivationalModelling/mm-local-editor/wiki/Deleting-Existing-Goals)
 ### [Arranging the Hierarchy](https://github.com/MotivationalModelling/mm-local-editor/wiki/Arranging-the-Hierarchy)
 ### [Editing the Model](https://github.com/MotivationalModelling/mm-local-editor/wiki/Editing-the-Model)
 ### [Exporting the Model](https://github.com/MotivationalModelling/mm-local-editor/wiki/Exporting-the-Model)
