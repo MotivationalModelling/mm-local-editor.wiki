@@ -22,7 +22,7 @@
 ### [Opening a Saved Model](https://github.com/MotivationalModelling/mm-local-editor/wiki/Opening-a-Saved-Model)
 
 
-## Bibliography
+## Related Information
 ### [Bibliography](https://github.com/MotivationalModelling/mm-local-editor/wiki/bibliography)
 
 ## Coding notes
