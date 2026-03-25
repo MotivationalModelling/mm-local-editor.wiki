@@ -17,11 +17,11 @@ There are two main steps to add a new goal to the model via the goal list: first
 
 (4) Drag the goal to the hierarchy view on the left.
 
-![add new goal screenshot](https://github.com/MotivationalModelling/mm-local-editor/blob/main/wiki_images/annotated_screenshots/NewGoalToHierarchy.png)
+![drag goal screenshot](https://github.com/MotivationalModelling/mm-local-editor/blob/main/wiki_images/annotated_screenshots/NewGoalToHierarchy.png)
 
 (5) The goal will now appear in the rendered model if you go to the model view.
 
-![add new goal screenshot](https://github.com/MotivationalModelling/mm-local-editor/blob/main/wiki_images/annotated_screenshots/NewGoalInModel.png)
+![new goal screenshot](https://github.com/MotivationalModelling/mm-local-editor/blob/main/wiki_images/annotated_screenshots/NewGoalInModel.png)
 
 ## Adding a new goal via the model toolbar
 (1) If you have not already, go to the "Arrange Hierarchy / Render Model" page.
