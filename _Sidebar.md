@@ -22,9 +22,8 @@
 ### [Opening a Saved Model](https://github.com/MotivationalModelling/mm-local-editor/wiki/Opening-a-Saved-Model)
 
 
-## Other Features
-### [1. Export & Save Models](https://github.com/MotivationalModelling/mm-local-editor/wiki/1.-Export-&-Save-Models)
-### [2. Customisable Graph Layout and color](https://github.com/MotivationalModelling/mm-local-editor/wiki/2.-Customisable-Graph-Layout-and-color)
+## Bibliography
+### [Bibliography](https://github.com/MotivationalModelling/mm-local-editor/wiki/bibliography)
 
 ## Coding notes
 ### [1. Code formatting](https://github.com/MotivationalModelling/mm-local-editor/wiki/Code-formatting)
