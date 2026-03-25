@@ -25,6 +25,6 @@ You can delete existing goals individually or as a group. Similar to adding goal
 
 (2) Select goals in the model by clicking on them or dragging a selection box. To select multiple individual goals, hold down the `Ctrl` key (or `Cmd` on Mac) and click on them.
 
-![go to editor page 2](https://github.com/MotivationalModelling/mm-local-editor/blob/main/wiki_images/screenshots/SelectGoal.png)
+![select goal in model](https://github.com/MotivationalModelling/mm-local-editor/blob/main/wiki_images/screenshots/SelectGoal.png)
 
 (3) Press the `Delete` key on your keyboard to remove them.
