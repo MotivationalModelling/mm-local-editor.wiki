@@ -33,7 +33,7 @@
 - **Aoxiang Xiao** - Software Developer
 - **Xinyi Yuan** - Software Developer
 - **Qingying Lyu** - Software Developer
-- **Eaghav Dabra** - Software Developer
+- **Raghav Dabra** - Software Developer
 
 ## Original Software Development Team (2018 SWEN90013)
 
