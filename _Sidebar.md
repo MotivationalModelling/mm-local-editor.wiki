@@ -24,6 +24,7 @@
 
 ## Related Information
 ### [Bibliography](https://github.com/MotivationalModelling/mm-local-editor/wiki/bibliography)
+### [Contributors](https://github.com/MotivationalModelling/mm-local-editor/wiki/contributors)
 
 ## Coding notes
 ### [1. Code formatting](https://github.com/MotivationalModelling/mm-local-editor/wiki/Code-formatting)
