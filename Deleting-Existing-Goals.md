@@ -1,4 +1,4 @@
-You can delete existing goals individually or as a group. Similar to adding goals, the deletion can be done by multiple ways: via the goal list, the hierarchy view or the rendered model.
+You can delete existing goals individually or as a group. Similar to adding goals, the deletion can be done by multiple ways: via the goal list, the hierarchy or the rendered model.
 
 > Note: Deleting a goal also deletes its child goals and any copies of it.
 
@@ -9,8 +9,8 @@ You can delete existing goals individually or as a group. Similar to adding goal
 
 > Note: You can only delete selected goal groups from one category at a time.
 
-## Deleting existing goal(s) via hierarchy view
-(1) In the hierarchy view, hover over a goal to reveal its action buttons. Click the delete button to remove it.
+## Deleting existing goal(s) via hierarchy
+(1) In the hierarchy panel, hover over a goal to reveal its action buttons. Click the delete button to remove it.
 
 ![group deletion screenshot](https://github.com/MotivationalModelling/mm-local-editor/blob/main/wiki_images/annotated_screenshots/GroupDeletion.png)
 
