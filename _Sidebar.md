@@ -1,31 +1,33 @@
-# Contents
+# AMMBER Wiki
 
-## [Home](https://github.com/MotivationalModelling/mm-local-editor/wiki)
+[Home](Home)
 
 ## Introduction
-### [Getting Started](https://github.com/MotivationalModelling/mm-local-editor/wiki/Getting-Started)
 
-## Navigating the Interface
-### [Home Page](https://github.com/MotivationalModelling/mm-local-editor/wiki/Home-Page)
-### Editor Page
-- [Editor 1 - Enter Goals / Arrange Hierarchy](https://github.com/MotivationalModelling/mm-local-editor/wiki/Editor-1-Enter-Goals-And-Arrange-Hierarchy)
-- [Editor 2 - Arrange Hierarchy / Render Model](https://github.com/MotivationalModelling/mm-local-editor/wiki/Editor-2-Arrange-Hierarchy-And-Render-Model)
+- [Getting Started](Getting-Started)
+- [Home Page](Home-Page)
+- [Create a New Model](Create-a-New-Model)
+- [Open a Saved Model](Opening-a-Saved-Model)
 
-## Core Features
-### [Creating a New Model (With Default Goals)](https://github.com/MotivationalModelling/mm-local-editor/wiki/Create-a-New-Model)
-### Editing the Goals
-- [Adding New Goals](https://github.com/MotivationalModelling/mm-local-editor/wiki/Adding-New-Goals)
-- [Deleting Existing Goals](https://github.com/MotivationalModelling/mm-local-editor/wiki/Deleting-Existing-Goals)
-### [Editing the Model](https://github.com/MotivationalModelling/mm-local-editor/wiki/Editing-the-Model)
-### [Exporting the Model](https://github.com/MotivationalModelling/mm-local-editor/wiki/Exporting-the-Model)
-### [Saving the Model](https://github.com/MotivationalModelling/mm-local-editor/wiki/Saving-the-Model)
-### [Opening a Saved Model](https://github.com/MotivationalModelling/mm-local-editor/wiki/Opening-a-Saved-Model)
+## Build and edit a model
 
+- [Editor 1: Enter Goals and Arrange the Hierarchy](Editor-1-Enter-Goals-And-Arrange-Hierarchy)
+- [Add New Goals](Adding-New-Goals)
+- [Delete Existing Goals](Deleting-Existing-Goals)
+- [Editor 2: Arrange the Hierarchy and Render the Model](Editor-2-Arrange-Hierarchy-And-Render-Model)
+- [Edit the Model](Editing-the-Model)
 
-## Related Information
-### [Bibliography](https://github.com/MotivationalModelling/mm-local-editor/wiki/bibliography)
-### [Contributors](https://github.com/MotivationalModelling/mm-local-editor/wiki/contributors)
+## Save, export, and customize
 
-## Coding notes
-### [1. Code formatting](https://github.com/MotivationalModelling/mm-local-editor/wiki/Code-formatting)
-### [2. Making a release](https://github.com/MotivationalModelling/mm-local-editor/wiki/making-a-release)
+- [Save the Model](Saving-the-Model)
+- [Export the Model](Exporting-the-Model)
+
+## Develop and maintain AMMBER
+
+- [Installation](Installation)
+- [Branch Naming and Pull Requests](Branching-and-Pull-Requests)
+- [Testing](Testing)
+- [Deployment](Deployment)
+- [Making a Release](Making-a-release)
+- [Code Formatting](Code-formatting)
+- [Contributors](contributors)
